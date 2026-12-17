@@ -2,7 +2,7 @@
 
 Proyecto final de la carrera **AI Automation (Coderhouse)**, por Constanza Quijano.
 
-Es un prototipo para **SYLVER**, una empresa de servicios eléctricos de Rosario. El asistente atiende las consultas que llegan por WhatsApp (simulado con el Chat Trigger de n8n), responde con la información oficial de la empresa usando **RAG** y **decide qué hacer con cada mensaje**:
+Es un prototipo para **SYLVER**, una empresa de servicios eléctricos de Rosario y alrededores. El asistente atiende las consultas que llegan por WhatsApp (simulado con el Chat Trigger de n8n), responde con la información oficial de la empresa usando **RAG** y **decide qué hacer con cada mensaje**:
 - responder;
 - derivar a un asesor;
 - marcar una urgencia;
@@ -50,7 +50,7 @@ Cada decisión dispara acciones reales: un mail al asesor, un lead en Google She
 - **Repago:** menos de 1 mes (0,8 meses).
 - **ROI año 1:** (245.750 × 12 − 200.000) / (200.000 + 36.250 × 12) ≈ **4,3× (433 %)**.
 
-Los valores son supuestos conservadores de una empresa chica. El cálculo se rehace fácil cambiando las consultas por día o el valor hora.
+Los valores son estimados considerando que hablamos de una empresa chica. El cálculo varia segun las consultas por día o el valor hora.
 
 ---
 
